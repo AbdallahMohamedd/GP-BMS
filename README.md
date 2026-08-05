@@ -74,7 +74,7 @@ A high-fidelity simulation model of the battery system was created in Simulink:
 
 ## 👥 Team Members
 
-- Abdulla Mohamed Ibrahim
+- Abdullah Mohamed Ibrahim
 - Amr Ahmed Hassan
 - Yomna Mohamed Abdelfadeel
 - Ganna Ayman Mounir
